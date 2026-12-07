@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ProHostix — Our Work</title>
-<meta name="description" content="Software we've built and shipped: Pype ERM, SkillDad and Pype CRM. Call ProHostix on +91 99586 69738.">
+<meta name="description" content="Live platforms built by ProHostix: Pype ERM, Pype CRM, SkillDad, and websites for Edufolio, Edumentora, TIMS Education and more. Call +91 99586 69738.">
 <meta property="og:title" content="ProHostix — Our Work">
-<meta property="og:description" content="Live products we've designed, built and shipped. Talk to us: +91 99586 69738.">
+<meta property="og:description" content="Our own products and the platforms we've built for clients — all live. Talk to us: +91 99586 69738.">
 <meta property="og:image" content="assets/works/pypeerm.jpg">
 <meta name="theme-color" content="#07130e">
 <link rel="icon" href="assets/logo.png">
@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#07130e; --bg-2:#0c1d15; --line:rgba(255,255,255,.09);
+    --bg:#07130e; --bg-2:#0c1d15; --bg-3:#10261c; --line:rgba(255,255,255,.09);
     --text:#eef5f1; --muted:#9bb2a7; --green:#00a36c; --green-hi:#2ee59d;
     --radius:22px; --max:1180px;
   }
@@ -30,15 +30,15 @@
   /* ---------- top bar ---------- */
   .bar{position:absolute;inset:0 0 auto 0;z-index:5}
   .bar .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.01em}
+  .brand{display:flex;align-items:center;gap:10px;font-size:20px;letter-spacing:-.01em}
   .brand img{width:28px;height:28px}
-  .brand span{color:var(--green-hi)}
   .brand b{font-weight:800}
+  .brand span{color:var(--green-hi)}
   .bar-call{font-weight:700;font-size:15px;padding:10px 18px;border:1px solid var(--line);border-radius:999px;transition:.2s}
   .bar-call:hover{border-color:var(--green-hi);color:var(--green-hi)}
 
   /* ---------- intro ---------- */
-  .intro{position:relative;min-height:min(88vh,860px);display:flex;align-items:center;padding:140px 0 90px;overflow:hidden}
+  .intro{position:relative;min-height:min(88vh,860px);display:flex;align-items:center;padding:140px 0 70px;overflow:hidden}
   .intro::before{content:"";position:absolute;width:900px;height:900px;right:-300px;top:-320px;border-radius:50%;
        background:radial-gradient(circle,rgba(0,163,108,.35),transparent 62%);pointer-events:none}
   .intro::after{content:"";position:absolute;inset:0;pointer-events:none;
@@ -52,7 +52,7 @@
   @keyframes pulse{50%{box-shadow:0 0 0 11px rgba(46,229,157,0)}}
   h1{font-size:clamp(42px,7.4vw,96px);line-height:1;letter-spacing:-.045em;font-weight:800;max-width:14ch}
   h1 em{font-style:normal;color:var(--green-hi)}
-  .lede{margin-top:28px;font-size:clamp(17px,2vw,21px);color:var(--muted);max-width:52ch}
+  .lede{margin-top:28px;font-size:clamp(17px,2vw,21px);color:var(--muted);max-width:54ch}
   .actions{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px}
   .btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:16px;padding:16px 26px;border-radius:999px;transition:.2s}
   .btn-primary{background:var(--green);color:#fff}
@@ -60,36 +60,66 @@
   .btn-ghost{border:1px solid var(--line)}
   .btn-ghost:hover{border-color:var(--text)}
   .btn svg{width:18px;height:18px}
+  .names{margin-top:56px;display:flex;flex-wrap:wrap;gap:10px 28px;color:var(--muted);font-weight:700;font-size:15px}
+  .names a{opacity:.75;transition:.2s}
+  .names a:hover{opacity:1;color:var(--green-hi)}
+  .names .lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;width:100%}
 
   /* ---------- works ---------- */
-  .works{padding:60px 0 120px}
-  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:56px;flex-wrap:wrap}
+  .works{padding:40px 0 110px}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:24px;flex-wrap:wrap}
   .sec-head h2{font-size:clamp(34px,5vw,60px);letter-spacing:-.04em;line-height:1.02;font-weight:800}
-  .sec-head p{color:var(--muted);max-width:36ch}
-  .work{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
-  .work:nth-child(even){grid-template-columns:1fr 1.25fr}
-  .work:nth-child(even) .shot{order:2}
+  .sec-head p{color:var(--muted);max-width:38ch}
+  .group-title{display:flex;align-items:center;gap:16px;margin:72px 0 8px;font-size:13px;font-weight:800;letter-spacing:.16em;
+       text-transform:uppercase;color:var(--green-hi)}
+  .group-title::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  .work{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start;padding:56px 0;border-top:1px solid var(--line)}
+  .group-title + .work{border-top:0}
+  .work.flip{grid-template-columns:1fr 1.2fr}
+  .work.flip .media{order:2}
   .work > *{min-width:0}
+  .media{position:sticky;top:24px}
   .shot{display:block;border-radius:var(--radius);background:var(--bg-2);border:1px solid var(--line);padding:10px;
        box-shadow:0 40px 80px -30px rgba(0,0,0,.6);transition:transform .35s ease}
-  .shot:hover{transform:translateY(-6px) rotate(-.3deg)}
+  .shot:hover{transform:translateY(-6px)}
   .chrome{display:flex;align-items:center;gap:6px;padding:4px 6px 12px}
   .chrome i{width:10px;height:10px;border-radius:50%;background:#2a3b33}
   .chrome span{margin-left:10px;font-size:12px;color:var(--muted);background:rgba(255,255,255,.05);padding:4px 12px;border-radius:999px}
-  .shot img{height:auto;border-radius:14px;aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%}
-  .num{font-size:14px;font-weight:700;color:var(--green-hi);letter-spacing:.1em}
-  .work h3{font-size:clamp(30px,3.6vw,44px);letter-spacing:-.035em;line-height:1.05;margin:10px 0 14px;font-weight:800}
-  .work p{color:var(--muted);font-size:17px}
-  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px}
+  .shot img{width:100%;height:auto;border-radius:14px;aspect-ratio:16/10;object-fit:cover;object-position:top}
+
+  .kicker{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.1em;
+       text-transform:uppercase;color:var(--green-hi)}
+  .badge{font-size:11px;letter-spacing:.12em;padding:4px 10px;border-radius:999px;background:var(--green);color:#fff}
+  .work h3{font-size:clamp(30px,3.6vw,44px);letter-spacing:-.035em;line-height:1.05;margin:12px 0 10px;font-weight:800}
+  .hook{font-size:19px;font-weight:600;color:var(--text);line-height:1.4}
+  .story{margin-top:24px;display:grid;gap:16px}
+  .beat{position:relative;padding-left:20px}
+  .beat::before{content:"";position:absolute;left:0;top:7px;bottom:0;width:2px;border-radius:2px;background:linear-gradient(var(--green-hi),transparent)}
+  .beat b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--text);margin-bottom:4px}
+  .beat p{color:var(--muted);font-size:16px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+  .stat{background:var(--bg-2);border:1px solid var(--line);border-radius:16px;padding:16px}
+  .stat strong{display:block;font-size:24px;letter-spacing:-.03em;color:var(--green-hi);line-height:1.1}
+  .stat span{font-size:13px;color:var(--muted)}
+  .feats{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin-top:24px}
+  .feats li{display:flex;gap:10px;font-size:15px;color:var(--text)}
+  .feats li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;
+       background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/11px no-repeat}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 26px}
   .tags span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
-  .visit{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--green-hi);border-bottom:1px solid currentColor;padding-bottom:2px}
+  .visit{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--green-hi);border-bottom:1px solid currentColor;padding-bottom:2px;transition:gap .2s}
   .visit:hover{gap:12px}
+
+  /* client rows are a touch lighter */
+  .work.client{grid-template-columns:1fr 1fr}
+  .work.client.flip{grid-template-columns:1fr 1fr}
 
   /* ---------- contact ---------- */
   .contact{padding:0 0 100px}
   .card{position:relative;overflow:hidden;border-radius:32px;padding:clamp(40px,7vw,88px);
        background:linear-gradient(135deg,#00a36c 0%,#007a52 60%,#05563b 100%)}
-  .card::after{content:"";position:absolute;right:-60px;bottom:-60px;width:340px;height:340px;opacity:.14;
+  .card::after{content:"";position:absolute;right:-40px;top:50%;transform:translateY(-50%);width:360px;height:360px;opacity:.12;
        background:url(assets/logo.png) center/contain no-repeat;filter:brightness(0) invert(1)}
   .card > *{position:relative;z-index:1}
   .card .eyebrow{color:#d8ffee}
@@ -110,19 +140,21 @@
   footer{padding:28px 0 40px;color:var(--muted);font-size:14px}
   footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
-  /* mobile sticky call */
   .sticky{display:none}
 
-  /* reveal */
   .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
   .rv.in{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.eyebrow i{animation:none}}
 
   @media (max-width:860px){
-    .work,.work:nth-child(even){grid-template-columns:1fr;gap:28px;padding:44px 0}
-    .work:nth-child(even) .shot{order:0}
-    .intro{min-height:auto;padding:120px 0 60px}
+    .work,.work.flip,.work.client,.work.client.flip{grid-template-columns:1fr;gap:28px;padding:44px 0}
+    .work.flip .media{order:0}
+    .media{position:static}
+    .intro{min-height:auto;padding:120px 0 50px}
     .bar-call{display:none}
+    .feats{grid-template-columns:1fr}
+    .stat{padding:12px}
+    .stat strong{font-size:19px}
     .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;gap:10px}
     .sticky a{flex:1;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.45)}
     footer{padding-bottom:100px}
@@ -139,75 +171,231 @@
 </header>
 
 <main>
-  <!-- 1. Intro -->
+  <!-- ================= 1. Intro ================= -->
   <section class="intro">
     <div class="wrap">
-      <div class="eyebrow"><i></i>Live products, built by us</div>
+      <div class="eyebrow"><i></i>8 live platforms · built by us</div>
       <h1>We build software that's <em>already working.</em></h1>
-      <p class="lede">ProHostix designs, builds and runs web platforms for growing businesses. Don't take our word for it — open the sites below. They're live.</p>
+      <p class="lede">ProHostix builds its own software products and the platforms our clients run their business on. Don't take our word for it. Open any of the sites below: they're live.</p>
       <div class="actions">
         <a href="#work" class="btn btn-primary">See our work
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
         <a href="#contact" class="btn btn-ghost">Talk to us</a>
       </div>
+      <nav class="names" aria-label="Projects">
+        <span class="lbl">Jump to a project</span>
+        <a href="#pype-erm">Pype ERM</a><a href="#pype-crm">Pype CRM</a><a href="#skilldad">SkillDad</a>
+        <a href="#edufolio">Edufolio</a><a href="#edumentora">Edumentora</a><a href="#tims">TIMS Education</a>
+        <a href="#irps">IRPS</a><a href="#miu">MIU</a>
+      </nav>
     </div>
   </section>
 
-  <!-- 2. Works -->
+  <!-- ================= 2. Works ================= -->
   <section class="works" id="work">
     <div class="wrap">
       <div class="sec-head rv">
         <h2>Our work.</h2>
-        <p>Every project here is live. Click through and use it yourself.</p>
+        <p>Every project here is live. Read the story, then click through and use it yourself.</p>
       </div>
 
-      <div class="list">
-        <article class="work rv">
+      <!-- ---------- Our products ---------- -->
+      <div class="group-title rv">Our products</div>
+
+      <article class="work rv" id="pype-erm">
+        <div class="media">
           <a class="shot" href="https://pypeerm.com" target="_blank" rel="noopener">
             <div class="chrome"><i></i><i></i><i></i><span>pypeerm.com</span></div>
-            <img src="assets/works/pypeerm.jpg" alt="Pype ERM website homepage" loading="lazy" width="1200" height="750">
+            <img src="assets/works/pypeerm.jpg" alt="Pype ERM homepage" loading="lazy" width="1200" height="750">
           </a>
-          <div>
-            <div class="num">01 — ERP</div>
-            <h3>Pype ERM</h3>
-            <p>One platform to run an entire educational institution — admissions, fees, attendance, academics, HR and payroll in a single login.</p>
-            <div class="tags"><span>Education</span><span>ERP</span><span>Finance &amp; HR</span></div>
-            <a class="visit" href="https://pypeerm.com" target="_blank" rel="noopener">Visit pypeerm.com ↗</a>
+        </div>
+        <div>
+          <div class="kicker">01 · ERP for education <span class="badge">Our product</span></div>
+          <h3>Pype ERM</h3>
+          <p class="hook">Many software hassles. One simple solution: a whole institution, run from one login.</p>
+          <div class="story">
+            <div class="beat"><b>The problem</b><p>Schools and colleges ran admissions, fees, attendance and payroll in separate registers, spreadsheets and apps. Nothing was connected, and staff spent their days searching for information.</p></div>
+            <div class="beat"><b>What we built</b><p>One platform where admissions, fees, classes, staff and official records are all connected. Every role gets its own dashboard, and parents pay fees by UPI.</p></div>
+            <div class="beat"><b>Today</b><p>Institutions see admissions, collections and attendance in real time. Fee reminders go out automatically on WhatsApp and email.</p></div>
           </div>
-        </article>
+          <ul class="feats">
+            <li>UPI-ready fee collection</li><li>Role-based dashboards</li>
+            <li>Admissions to HR &amp; payroll</li><li>WhatsApp, email &amp; push alerts</li>
+            <li>Multi-branch scheduling</li><li>Guided setup &amp; training</li>
+          </ul>
+          <div class="tags"><span>Education</span><span>ERP</span><span>Finance &amp; HR</span></div>
+          <a class="visit" href="https://pypeerm.com" target="_blank" rel="noopener">Visit pypeerm.com ↗</a>
+        </div>
+      </article>
 
-        <article class="work rv">
-          <a class="shot" href="https://skilldad.com" target="_blank" rel="noopener">
-            <div class="chrome"><i></i><i></i><i></i><span>skilldad.com</span></div>
-            <img src="assets/works/skilldad.jpg" alt="SkillDad website homepage" loading="lazy" width="1200" height="750">
-          </a>
-          <div>
-            <div class="num">02 — Learning platform</div>
-            <h3>SkillDad</h3>
-            <p>A digital learning platform connecting students with courses, universities and job opportunities — built mobile-first to scale.</p>
-            <div class="tags"><span>EdTech</span><span>Courses</span><span>Careers</span></div>
-            <a class="visit" href="https://skilldad.com" target="_blank" rel="noopener">Visit skilldad.com ↗</a>
-          </div>
-        </article>
-
-        <article class="work rv">
+      <article class="work flip rv" id="pype-crm">
+        <div class="media">
           <a class="shot" href="https://pypecrm.com" target="_blank" rel="noopener">
             <div class="chrome"><i></i><i></i><i></i><span>pypecrm.com</span></div>
-            <img src="assets/works/pypecrm.jpg" alt="Pype CRM website homepage" loading="lazy" width="1200" height="750">
+            <img src="assets/works/pypecrm.jpg" alt="Pype CRM homepage" loading="lazy" width="1200" height="750">
           </a>
-          <div>
-            <div class="num">03 — CRM</div>
-            <h3>Pype CRM</h3>
-            <p>A CRM that replaces spreadsheets — track leads, automate WhatsApp and call follow-ups, and see the whole sales pipeline in real time.</p>
-            <div class="tags"><span>Sales</span><span>WhatsApp automation</span><span>AI</span></div>
-            <a class="visit" href="https://pypecrm.com" target="_blank" rel="noopener">Visit pypecrm.com ↗</a>
+        </div>
+        <div>
+          <div class="kicker">02 · AI sales CRM <span class="badge">Our product</span></div>
+          <h3>Pype CRM</h3>
+          <p class="hook">The CRM built to replace every spreadsheet, with AI that tells your team which lead to call next.</p>
+          <div class="story">
+            <div class="beat"><b>The problem</b><p>Admission and sales teams were losing leads between spreadsheets, WhatsApp chats and missed calls. Nobody could see the full pipeline.</p></div>
+            <div class="beat"><b>What we built</b><p>A CRM where leads from Meta Ads are assigned to an owner instantly, calls are recorded to each lead's timeline, and Pype AI scores how likely each deal is to close.</p></div>
+            <div class="beat"><b>Today</b><p>Education businesses use it, including several of the clients on this page. It comes with a free 14-day trial and no credit card.</p></div>
           </div>
-        </article>
-      </div>
+          <div class="stats">
+            <div class="stat"><strong>225+</strong><span>institutes onboarded</span></div>
+            <div class="stat"><strong>&lt;5 min</strong><span>WhatsApp reply time</span></div>
+            <div class="stat"><strong>AI</strong><span>lead scoring</span></div>
+          </div>
+          <ul class="feats">
+            <li>Meta Ads lead auto-assign</li><li>WhatsApp automation</li>
+            <li>Call recording to timeline</li><li>Real-time pipeline</li>
+          </ul>
+          <div class="tags"><span>Sales</span><span>Automation</span><span>AI</span></div>
+          <a class="visit" href="https://pypecrm.com" target="_blank" rel="noopener">Visit pypecrm.com ↗</a>
+        </div>
+      </article>
+
+      <article class="work rv" id="skilldad">
+        <div class="media">
+          <a class="shot" href="https://skilldad.com" target="_blank" rel="noopener">
+            <div class="chrome"><i></i><i></i><i></i><span>skilldad.com</span></div>
+            <img src="assets/works/skilldad.jpg" alt="SkillDad homepage" loading="lazy" width="1200" height="750">
+          </a>
+        </div>
+        <div>
+          <div class="kicker">03 · Learning platform <span class="badge">Our product</span></div>
+          <h3>SkillDad</h3>
+          <p class="hook">From confusion to career: a university degree and job-ready skills on one platform.</p>
+          <div class="story">
+            <div class="beat"><b>The problem</b><p>Students had to choose between a degree and practical skills, and then go looking for jobs on their own.</p></div>
+            <div class="beat"><b>What we built</b><p>A learning platform that pairs university programmes with work-based skill courses, such as an MBA from Manipal University Jaipur plus Digital Marketing with AI, and adds job alerts.</p></div>
+            <div class="beat"><b>Today</b><p>A venture started by IITians and leading job providers, with partner universities in India and abroad and learning available 24/7.</p></div>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>196K+</strong><span>job openings listed</span></div>
+            <div class="stat"><strong>215K+</strong><span>hiring partners</span></div>
+            <div class="stat"><strong>24/7</strong><span>learning access</span></div>
+          </div>
+          <div class="tags"><span>EdTech</span><span>Work-based learning</span><span>Careers</span></div>
+          <a class="visit" href="https://skilldad.com" target="_blank" rel="noopener">Visit skilldad.com ↗</a>
+        </div>
+      </article>
+
+      <!-- ---------- Client stories ---------- -->
+      <div class="group-title rv">Built for clients</div>
+
+      <article class="work client flip rv" id="edufolio">
+        <div class="media">
+          <a class="shot" href="https://edufolio.org/" target="_blank" rel="noopener">
+            <div class="chrome"><i></i><i></i><i></i><span>edufolio.org</span></div>
+            <img src="assets/works/edufolio.jpg" alt="Edufolio homepage" loading="lazy" width="1200" height="750">
+          </a>
+        </div>
+        <div>
+          <div class="kicker">04 · Online degree advisor · Kochi</div>
+          <h3>Edufolio</h3>
+          <p class="hook">A website that helps students pick an online degree in minutes, not weeks.</p>
+          <div class="story">
+            <div class="beat"><b>The challenge</b><p>Students were trying to compare dozens of online universities, with different fees, approvals and programmes, with no single place to do it.</p></div>
+            <div class="beat"><b>What we built</b><p>A Course Finder, a programme catalogue showing the fee per semester and EMI options, and a university directory with NAAC grades. Each page leads to free counselling.</p></div>
+            <div class="beat"><b>Today</b><p>Edufolio enrols students nationwide in UGC-DEB approved MBA, MCA, BBA, BCA and B.Com programmes.</p></div>
+          </div>
+          <div class="tags"><span>Course finder</span><span>University directory</span><span>Lead capture</span></div>
+          <a class="visit" href="https://edufolio.org/" target="_blank" rel="noopener">Visit edufolio.org ↗</a>
+        </div>
+      </article>
+
+      <article class="work client rv" id="edumentora">
+        <div class="media">
+          <a class="shot" href="https://www.edumentora.com/" target="_blank" rel="noopener">
+            <div class="chrome"><i></i><i></i><i></i><span>edumentora.com</span></div>
+            <img src="assets/works/edumentora.jpg" alt="Edumentora homepage" loading="lazy" width="1200" height="750">
+          </a>
+        </div>
+        <div>
+          <div class="kicker">05 · Credit transfer · Kerala</div>
+          <h3>Edumentora</h3>
+          <p class="hook">"Without starting over, continue your degree": a site built around one promise.</p>
+          <div class="story">
+            <div class="beat"><b>The challenge</b><p>Students who had to stop their B.Tech, UG or PG courses didn't know whether their credits still counted, or where they could transfer them.</p></div>
+            <div class="beat"><b>What we built</b><p>A site with an eligibility check right in the first screen, pages for programmes and partner universities, a ticker of admission deadlines and one-tap WhatsApp chat.</p></div>
+            <div class="beat"><b>Today</b><p>Students check their eligibility in a few steps and are matched with UGC-recognised universities where they can resume from an advanced semester.</p></div>
+          </div>
+          <div class="tags"><span>Eligibility checker</span><span>Admissions</span><span>WhatsApp</span></div>
+          <a class="visit" href="https://www.edumentora.com/" target="_blank" rel="noopener">Visit edumentora.com ↗</a>
+        </div>
+      </article>
+
+      <article class="work client flip rv" id="tims">
+        <div class="media">
+          <a class="shot" href="https://www.timseducation.com/" target="_blank" rel="noopener">
+            <div class="chrome"><i></i><i></i><i></i><span>timseducation.com</span></div>
+            <img src="assets/works/tims.jpg" alt="TIMS Education homepage" loading="lazy" width="1200" height="750">
+          </a>
+        </div>
+        <div>
+          <div class="kicker">06 · Education institute</div>
+          <h3>TIMS Education</h3>
+          <p class="hook">18 years of reputation, now with a website and an AI advisor that answers students instantly.</p>
+          <div class="story">
+            <div class="beat"><b>The challenge</b><p>TIMS offers everything from SSLC and Plus Two to degrees, PG, B.Tech and skill courses across many universities. Students needed one clear place to find the right course.</p></div>
+            <div class="beat"><b>What we built</b><p>A full website with a university finder and course catalogue, the TIMS AI chat assistant, a student login, a live admissions ticker and a gallery of events.</p></div>
+            <div class="beat"><b>Today</b><p>Students can explore courses, ask TIMS AI their questions at any hour, and send an enquiry straight to an advisor.</p></div>
+          </div>
+          <div class="tags"><span>AI chat assistant</span><span>Student portal</span><span>Course catalogue</span></div>
+          <a class="visit" href="https://www.timseducation.com/" target="_blank" rel="noopener">Visit timseducation.com ↗</a>
+        </div>
+      </article>
+
+      <!-- IRPS and MIU: listed as "probable" by the client. Confirm before going live; delete the article to remove. -->
+      <article class="work client rv" id="irps">
+        <div class="media">
+          <a class="shot" href="https://www.irpsedu.com/" target="_blank" rel="noopener">
+            <div class="chrome"><i></i><i></i><i></i><span>irpsedu.com</span></div>
+            <img src="assets/works/irps.jpg" alt="IRPS homepage" loading="lazy" width="1200" height="750">
+          </a>
+        </div>
+        <div>
+          <div class="kicker">07 · Doctoral admissions</div>
+          <h3>IRPS</h3>
+          <p class="hook">An admissions portal for PhD, DBA and DSc aspirants, with a real-time programme finder.</p>
+          <div class="story">
+            <div class="beat"><b>The challenge</b><p>Doctoral aspirants had to compare universities, degree types and fees across many partners, with very little clear information.</p></div>
+            <div class="beat"><b>What we built</b><p>A finder that filters by degree level, university and keyword. Each university has a profile showing acceptance rate, tuition and programmes, and a step-by-step process flow ends in Quick Apply.</p></div>
+            <div class="beat"><b>Today</b><p>Scholars can go from searching for a programme to applying, all on one portal.</p></div>
+          </div>
+          <div class="tags"><span>Program finder</span><span>University profiles</span><span>Quick apply</span></div>
+          <a class="visit" href="https://www.irpsedu.com/" target="_blank" rel="noopener">Visit irpsedu.com ↗</a>
+        </div>
+      </article>
+
+      <article class="work client flip rv" id="miu">
+        <div class="media">
+          <a class="shot" href="https://miu.edu.in/" target="_blank" rel="noopener">
+            <div class="chrome"><i></i><i></i><i></i><span>miu.edu.in</span></div>
+            <img src="assets/works/miu.jpg" alt="Manipur International University homepage" loading="lazy" width="1200" height="750">
+          </a>
+        </div>
+        <div>
+          <div class="kicker">08 · University website</div>
+          <h3>Manipur International University</h3>
+          <p class="hook">A complete university website for 10 schools, from admissions to exam results.</p>
+          <div class="story">
+            <div class="beat"><b>The challenge</b><p>A university has to serve students, staff, regulators and applicants from one site, and keep notices, results and disclosures up to date.</p></div>
+            <div class="beat"><b>What we built</b><p>A website covering 10 schools and 100+ programmes, admissions with fee structures, examinations and results, research, separate student and staff logins, PhD applications and public self-disclosure.</p></div>
+            <div class="beat"><b>Today</b><p>Admissions for 2026-27 run through the site, with announcements in both English and Meitei Mayek.</p></div>
+          </div>
+          <div class="tags"><span>University portal</span><span>Student &amp; staff login</span><span>Results</span></div>
+          <a class="visit" href="https://miu.edu.in/" target="_blank" rel="noopener">Visit miu.edu.in ↗</a>
+        </div>
+      </article>
     </div>
   </section>
 
-  <!-- 3. Contact -->
+  <!-- ================= 3. Contact ================= -->
   <section class="contact" id="contact">
     <div class="wrap">
       <div class="card rv">
@@ -246,7 +434,7 @@
 
 <script>
   document.getElementById('y').textContent = new Date().getFullYear();
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .08 });
   document.querySelectorAll('.rv').forEach(el => io.observe(el));
 </script>
 </body>
