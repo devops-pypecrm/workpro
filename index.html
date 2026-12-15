@@ -51,50 +51,19 @@
   .links a:hover{color:var(--text)}
   .nav-r{display:flex;align-items:center;gap:10px}
 
-  /* ----- hero ----- */
-  .frame{display:grid;grid-template-columns:190px 1fr 300px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
-       border-left:1px solid var(--line);border-right:1px solid var(--line)}
-  .frame > *{padding:34px 28px}
-  .f-left{border-right:1px solid var(--line);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1.5}
-  .f-left i{display:block;width:70px;height:1px;background:var(--text);margin-top:14px}
-  .f-mid{display:flex;align-items:center;justify-content:center;text-align:center}
-  h1{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(38px,5.4vw,78px);line-height:1;letter-spacing:.005em}
-  .f-right{border-left:1px solid var(--line);font-size:14px;color:var(--muted)}
-  .f-right .btn{display:flex;width:max-content;margin:18px 0 16px}
-  .checks{list-style:none;display:grid;gap:6px;font-size:12px}
-  .checks li{display:flex;align-items:center;gap:8px}
-  .checks li::before{content:"";width:12px;height:12px;border-radius:50%;border:1.5px solid var(--lime);
-       background:radial-gradient(var(--lime) 35%,transparent 40%)}
-
-  .stage{position:relative;height:560px;max-width:var(--max);margin:0 auto}
-  .pills{position:absolute;left:24px;top:30px;z-index:4;display:flex;flex-wrap:wrap;gap:8px;max-width:270px}
-  .pills span{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(6,15,11,.7)}
-  .giant{position:absolute;left:0;right:0;top:92px;text-align:center;z-index:1;font-family:var(--display);text-transform:uppercase;
-       font-size:min(25vw,360px);line-height:.92;letter-spacing:.005em;color:var(--text);white-space:nowrap;user-select:none}
-  .glow{position:absolute;left:50%;top:70px;transform:translateX(-50%);width:70%;height:420px;border-radius:50%;z-index:0;
-       background:radial-gradient(closest-side,rgba(0,163,108,.38),transparent);filter:blur(10px)}
-  .device{position:absolute;left:50%;top:44px;transform:translateX(-50%);width:min(42%,500px);z-index:3;border-radius:20px;
-       background:#0a0f0d;padding:9px;border:1px solid rgba(255,255,255,.2);box-shadow:0 50px 90px -20px rgba(0,0,0,.85),0 0 0 6px rgba(255,255,255,.04)}
+  /* ----- hero (minimal) ----- */
+  .hero{text-align:center;padding-top:56px}
+  .hero{padding-bottom:90px}
+  .hero .tag{margin-bottom:22px}
+  h1{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(46px,8.4vw,118px);line-height:.98;letter-spacing:.005em}
+  .hero-sub{margin:24px auto 0;max-width:46ch;font-size:clamp(16px,1.6vw,19px);color:var(--muted)}
+  .hero-cta{margin-top:32px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+  .hero-shot{position:relative;margin:64px auto 0;max-width:820px}
+  .glow{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:90%;height:90%;border-radius:50%;z-index:0;
+       background:radial-gradient(closest-side,rgba(0,163,108,.35),transparent);filter:blur(20px)}
+  .device{position:relative;z-index:1;border-radius:20px;background:#0a0f0d;padding:9px;border:1px solid rgba(255,255,255,.18);
+       box-shadow:0 50px 90px -20px rgba(0,0,0,.85)}
   .device img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:12px}
-  .device::before{content:"";position:absolute;top:3px;left:50%;width:6px;height:6px;border-radius:50%;background:#2a3a33;transform:translateX(-50%)}
-  .rock{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:64%;height:250px;z-index:2;
-       background:linear-gradient(180deg,#3a4d43 0%,#1a2822 35%,#0a110e 85%);
-       clip-path:polygon(2% 100%,0 76%,9% 52%,22% 42%,36% 50%,50% 30%,66% 44%,80% 34%,93% 50%,100% 78%,97% 100%)}
-  .rock::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.12),transparent 40%),radial-gradient(circle at 70% 20%,rgba(255,255,255,.08),transparent 35%)}
-  .script{position:absolute;right:30px;top:36px;z-index:4;font-family:var(--script);font-weight:600;font-size:34px;line-height:1;color:var(--lime);text-align:left;transform:rotate(-6deg)}
-  .script svg{position:absolute;left:-70px;top:34px;width:80px;height:70px;color:var(--lime)}
-  .float{position:absolute;z-index:5;background:#fff;color:var(--ink);border-radius:16px;padding:12px 16px;box-shadow:0 20px 40px -12px rgba(0,0,0,.6);font-size:12px;line-height:1.25}
-  .float strong{display:block;font-size:22px;font-weight:700;letter-spacing:-.02em}
-  .float.a{left:calc(50% - 330px);top:300px}
-  .float.b{left:calc(50% + 170px);top:350px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:13px}
-  .float.b i{width:34px;height:34px;border-radius:50%;background:var(--lime);display:grid;place-items:center}
-  .float.b i svg{width:17px;height:17px;color:var(--ink)}
-
-  /* ----- names strip ----- */
-  .strip{padding:30px 0 70px}
-  .strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 30px}
-  .strip a{font-family:var(--display);font-size:20px;text-transform:uppercase;letter-spacing:.02em;color:rgba(241,247,243,.5);transition:.2s}
-  .strip a:hover{color:var(--lime)}
 
   /* ----- why panel ----- */
   .why .panel{display:grid;grid-template-columns:1.05fr 1fr .8fr;gap:34px;align-items:center;padding:clamp(28px,4vw,52px);border-radius:var(--r);
@@ -105,6 +74,11 @@
   .why p.lead{margin:18px 0 26px;color:var(--muted);max-width:34ch}
   .why .imgbox{position:relative}
   .why .imgbox img{width:100%;aspect-ratio:4/4.3;object-fit:cover;object-position:left top;border-radius:22px;border:1px solid var(--line)}
+  .float{position:absolute;z-index:5;background:#fff;color:var(--ink);border-radius:16px;padding:12px 16px;box-shadow:0 20px 40px -12px rgba(0,0,0,.6);font-size:12px;line-height:1.25}
+  .float strong{display:block;font-size:22px;font-weight:700;letter-spacing:-.02em}
+  .float.b{display:flex;align-items:center;gap:10px;font-weight:600;font-size:13px}
+  .float.b i{width:34px;height:34px;border-radius:50%;background:var(--lime);display:grid;place-items:center}
+  .float.b i svg{width:17px;height:17px;color:var(--ink)}
   .imgbox .float.a{left:-18px;top:34px}
   .imgbox .float.b{left:auto;right:-14px;top:auto;bottom:26px}
   .why .side p{font-size:14px;color:var(--muted)}
@@ -198,25 +172,15 @@
   @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 
   @media (max-width:1020px){
-    .frame{grid-template-columns:1fr}
-    .f-left{border-right:0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding:16px 24px}
-    .f-left i{margin:0}
-    .f-right{border-left:0;border-top:1px solid var(--line)}
-    .f-mid{padding:36px 24px}
     .why .panel{grid-template-columns:1fr}
     .why .imgbox{max-width:520px}
-    .float.a,.float.b{display:none}
-    .imgbox .float.a,.imgbox .float.b{display:block}
   }
   @media (max-width:860px){
     .links,.nav-r .btn-out{display:none}
-    .stage{height:calc(62vw + 70px);margin-top:10px}
-    .giant{top:8vw;font-size:30vw}
-    .glow{top:6vw;height:60vw}
-    .device{top:20vw;width:54%;border-radius:12px;padding:5px}
+    .hero{padding-top:36px;padding-bottom:60px}
+    .hero-shot{margin-top:44px}
+    .device{border-radius:12px;padding:5px}
     .device img{border-radius:8px}
-    .rock{height:80px;width:92%}
-    .script,.pills{display:none}
     .sec-head{grid-template-columns:1fr}
     .sec-head p{justify-self:start}
     .proj-top,.proj-top.flip{grid-template-columns:1fr}
@@ -226,7 +190,6 @@
     .feats{grid-template-columns:1fr}
     .stat{padding:11px}
     .stat strong{font-size:18px}
-    .strip .wrap{justify-content:flex-start}
     .works{padding:70px 0 60px}
     .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;gap:10px}
     .sticky a{flex:1;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.5)}
@@ -248,29 +211,18 @@
 
 <main>
   <section class="hero wrap">
-    <div class="frame">
-      <div class="f-left">Built for<br>real businesses<i></i></div>
-      <div class="f-mid"><h1>Software that&rsquo;s<br><em>already working.</em></h1></div>
-      <div class="f-right">
-        ProHostix builds its own software products and the platforms our clients run their business on.
-        <a href="#products" class="btn btn-lime">See our work <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <ul class="checks"><li>Every project is live</li><li>Talk to the team that builds it</li></ul>
-      </div>
+    <div class="tag">Live products &middot; built by us</div>
+    <h1>Software that&rsquo;s<br><em>already working.</em></h1>
+    <p class="hero-sub">ProHostix builds its own software products and the platforms our clients run their business on.</p>
+    <div class="hero-cta">
+      <a href="#products" class="btn btn-lime">See our work <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="tel:+918921393656" class="btn btn-out">Call +91 89213 93656</a>
+    </div>
+    <div class="hero-shot">
+      <div class="glow"></div>
+      <div class="device"><img src="assets/works/pypeerm.jpg" alt="Pype ERM, one of our live products" width="1200" height="750"></div>
     </div>
   </section>
-
-  <div class="stage" aria-hidden="false">
-    <div class="pills"><span>Products</span><span>ERP</span><span>CRM</span><span>EdTech</span><span>Websites</span></div>
-    <div class="script">Live,<br>not mockups<svg viewBox="0 0 80 70" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M76 6C50 4 22 14 10 52"/><path d="M4 40l6 14 14-8"/></svg></div>
-    <div class="glow"></div>
-    <div class="giant" aria-hidden="true">Shipped</div>
-    <div class="device"><img src="assets/works/pypeerm.jpg" alt="Pype ERM, one of our live products" width="1200" height="750"></div>
-    <div class="rock"></div>
-    <div class="float a"><strong>8</strong>live platforms</div>
-    <div class="float b"><i><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></i>Built, run &amp; supported</div>
-  </div>
-
-  <nav class="strip" aria-label="Jump to a project"><div class="wrap"><a href="#pype-erm">Pype ERM</a><a href="#pype-crm">Pype CRM</a><a href="#skilldad">SkillDad</a><a href="#irps">IRPS</a><a href="#miu">MIU</a><a href="#tims">TIMS Education</a><a href="#edufolio">Edufolio</a><a href="#edumentora">Edumentora</a></div></nav>
 
   <section class="why wrap">
     <div class="panel rv">
